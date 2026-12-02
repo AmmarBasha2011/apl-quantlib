@@ -1,0 +1,18 @@
+{
+  "name": "quantlib",
+  "version": "1.0.0",
+  "title": "مكتبة quantlib للغة APL",
+  "description": "الرياضيات المالية. كلمات عربية للغة APL تلف حزمة QuantLib.",
+  "entry": "quantlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "QuantLib"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "quantlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-quantlib"
+}
